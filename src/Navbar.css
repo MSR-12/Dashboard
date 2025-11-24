@@ -1,0 +1,108 @@
+/* .pro,.b,.btn{
+    text-decoration: none;
+    color: #000;
+}
+.pro{
+    font-size: 20px;
+}
+.icon{
+    width: 70px;
+    height: 70px;
+    border-radius: 50px;
+    border: 2px solid;
+}
+.profile{
+    display: flex;
+    flex-direction: column;
+    padding-left: 30px;
+    padding-top: 30px;
+    width: 70px;
+
+}
+span{
+    text-align: right;
+    padding: 10px;
+    padding-left: 20px;
+    font-size: 15px;
+}
+.nav{
+    z-index: 100;
+    width: 300px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background: rgb(234, 249, 234);
+}
+.menu{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding-left: 15px;
+}
+.b{
+    width: 230px;
+    margin-top: 10px;
+    margin-left: 20px;
+    padding: 15px 0px 15px 0px ;  
+    transition: 1s; 
+    border-radius: 50px;
+    text-align: left;
+    padding-left: 40px; 
+}
+.b:hover{
+    background-color: rgb(118, 216, 118);
+}
+.btn{
+    margin-top: 30px;
+    padding: 10px 35px 10px 35px;
+    border-radius: 50px;
+    margin-left: -50px;
+    border: none;
+    cursor: pointer;
+    background-color: #e5e3e3;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.btn:hover{
+   background-color: #fff;
+} */
+ /* Sidebar Layout Styling */
+ *{
+    padding: 0;
+    margin: 0;
+ }
+.nav-link {
+  font-weight: 500;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: #0d6efd;
+  transform: translateX(5px);
+}
+
+.nav-link.active,
+.nav-link:focus {
+  background-color: #0b5ed7;
+  color: #fff !important;
+}
+
+.btn {
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #0d6efd;
+  color: white;
+}
+.navbar{
+    top: 0;
+    background: #2A7B9B;
+background: linear-gradient(180deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+}
+.lin:hover{
+    background-color: #bdbdbd;
+}
